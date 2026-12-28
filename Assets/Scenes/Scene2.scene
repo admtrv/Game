@@ -1,0 +1,185 @@
+version: 1.14.0
+entity: 71
+  IdentityComponent
+    name: Ambient Light
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 0, 0
+    rotation: 1, 0, 0, 0
+    scale: 1, 1, 1
+  LightComponent
+    light: AmbientLight
+      color: 1, 1, 1
+      intensity: 0.3
+      shadow: false
+entity: 72
+  IdentityComponent
+    name: Directional Light
+    tag
+  TransformComponent
+    parent: 0
+    position: -1.82574, 4.56435, 0.912871
+    rotation: 0.441152, 0.285969, 0.713799, -0.462707
+    scale: 1, 1, 1
+  LightComponent
+    light: DirectionalLight
+      color: 1, 1, 1
+      intensity: 1
+      shadow: true
+entity: 73
+  IdentityComponent
+    name: Ground
+    tag
+  ScriptComponent
+    script: Assets/Scripts/Scene2/Spawner.lua
+  TransformComponent
+    parent: 0
+    position: 0, 0, 0
+    rotation: 1, 0, 0, 0
+    scale: 1, 1, 1
+  RigidBodyComponent
+    motion: 2
+    mass: 1
+    velocity: 0, 0, 0
+    angularVelocity: 0, 0, 0
+    linearDamping: 0
+    angularDamping: 0.8
+    freezePositionX: false
+    freezePositionY: false
+    freezePositionZ: false
+    freezeRotationX: false
+    freezeRotationY: false
+    freezeRotationZ: false
+  ColliderComponent
+    shape: GroundCollider
+      level: 0
+      trigger: false
+      layer: 1
+      mask: -1
+      material: PhysicsMaterial
+        friction: 0.5
+        restitution: 0
+entity: 74
+  IdentityComponent
+    name: Camera
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 2, 5
+    rotation: 0.996195, -0.0871557, 0, 0
+    scale: 1, 1, 1
+  CameraComponent
+    projection: 0
+    fov: 60
+    height: 10
+    near: 0.1
+    far: 500
+    main: true
+entity: 75
+  IdentityComponent
+    name: Ball
+    tag: player
+  ScriptComponent
+    script: Assets/Scripts/Scene2/BallController.lua
+  TransformComponent
+    parent: 0
+    position: 0, 0.5, 0
+    rotation: 1, 0, 0, 0
+    scale: 1, 1, 1
+  RenderableComponent
+    renderable: Mesh
+      origin: 0, 0, 0
+      model: sphere:0.5,32,16
+      material: Material
+        shading: 0
+        diffuse: ColorTerm
+          color: 0.9, 0.3, 0.25
+          texture: MaterialSlot
+            texture
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+        specular: SpecularTerm
+          color: 0.5, 0.5, 0.5
+          texture: MaterialSlot
+            texture
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+          shininess: 32
+        normal: NormalTerm
+          texture: MaterialSlot
+            texture
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+        emissive: ColorTerm
+          color: 0, 0, 0
+          texture: MaterialSlot
+            texture
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+        settings: SettingsTerm
+          alphaMode: 0
+          alphaCutoff: 0.5
+          doubleSided: false
+  RigidBodyComponent
+    motion: 0
+    mass: 1
+    velocity: 0, 0, 0
+    angularVelocity: 0, 0, 0
+    linearDamping: 0
+    angularDamping: 0.8
+    freezePositionX: false
+    freezePositionY: false
+    freezePositionZ: false
+    freezeRotationX: false
+    freezeRotationY: false
+    freezeRotationZ: false
+  ColliderComponent
+    shape: SphereCollider
+      radius: 0.5
+      trigger: false
+      layer: 1
+      mask: -1
+      material: PhysicsMaterial
+        friction: 0.5
+        restitution: 0.9
+entity: 76
+  IdentityComponent
+    name: Scene Manager
+    tag
+  ScriptComponent
+    script: Assets/Scripts/SceneController.lua
+entity: 77
+  IdentityComponent
+    name: HUD
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 0, 0
+    rotation: 1, 0, 0, 0
+    scale: 1, 1, 1
+  CanvasComponent
+    order: 0
+    visible: true
+  ScriptComponent
+    script: Assets/Scripts/Scene2/Hud.lua

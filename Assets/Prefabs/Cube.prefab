@@ -1,0 +1,88 @@
+version: 1.9.0
+prefab: 7
+  IdentityComponent
+    name: Cube
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 0, 0
+    rotation: 1, 0, 0, 0
+    scale: 0.5, 0.5, 0.5
+  RenderableComponent
+    renderable: Mesh
+      origin: 0, 0, 0
+      model: box:1,1,1
+      material: Material
+        shading: 0
+        diffuse: ColorTerm
+          color: 0.311037, 0.979262, 1
+          texture: MaterialSlot
+            texture
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+        specular: SpecularTerm
+          color: 0.5, 0.5, 0.5
+          texture: MaterialSlot
+            texture
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+          shininess: 32
+        normal: NormalTerm
+          texture: MaterialSlot
+            texture
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+        emissive: ColorTerm
+          color: 0, 0, 0
+          texture: MaterialSlot
+            texture
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+        settings: SettingsTerm
+          alphaMode: 0
+          alphaCutoff: 0.5
+          doubleSided: false
+  ScriptComponent
+    script: Assets/Scripts/Scene2/Cube.lua
+  RigidBodyComponent
+    motion: 0
+    mass: 1
+    velocity: 0, 0, 0
+    angularVelocity: 0, 0, 0
+    linearDamping: 0
+    angularDamping: 0.8
+    freezePositionX: false
+    freezePositionY: false
+    freezePositionZ: false
+    freezeRotationX: false
+    freezeRotationY: false
+    freezeRotationZ: false
+  ColliderComponent
+    shape: BoxCollider
+      size: 0.5, 0.5, 0.5
+      trigger: false
+      layer: 1
+      mask: -1
+      material: PhysicsMaterial
+        friction: 0.5
+        restitution: 0

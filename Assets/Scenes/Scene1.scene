@@ -1,0 +1,131 @@
+version: 1.19.0
+entity: 1
+  IdentityComponent
+    name: Ambient Light
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 0, 0
+    rotation: 1, 0, 0, 0
+    scale: 1, 1, 1
+  LightComponent
+    light: AmbientLight
+      color: 1, 1, 1
+      intensity: 0.5
+      shadow: false
+entity: 2
+  IdentityComponent
+    name: Directional Light
+    tag
+  TransformComponent
+    parent: 0
+    position: -4.73, 4.46, -8.64
+    rotation: 0.789202, 0.479855, 0.175212, 0.340882
+    scale: 1, 1, 1
+  LightComponent
+    light: DirectionalLight
+      color: 1, 1, 1
+      intensity: 1
+      shadow: true
+entity: 3
+  IdentityComponent
+    name: Camera
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 1.2, 4
+    rotation: 0.996195, -0.0871557, 0, 0
+    scale: 1, 1, 1
+  CameraComponent
+    projection: 0
+    fov: 60
+    height: 10
+    near: 0.1
+    far: 500
+    main: true
+entity: 4
+  IdentityComponent
+    name: Scene Manager
+    tag
+  ScriptComponent
+    script: Assets/Scripts/SceneController.lua
+entity: 5
+  IdentityComponent
+    name: Background
+    tag
+  EnvironmentComponent
+    background: 1
+    color: 0.05, 0.05, 0.08
+    layout: 1
+    texture
+    right: Assets/Textures/Skybox/right.jpg
+    left: Assets/Textures/Skybox/left.jpg
+    top: Assets/Textures/Skybox/top.jpg
+    bottom: Assets/Textures/Skybox/bottom.jpg
+    front: Assets/Textures/Skybox/front.jpg
+    back: Assets/Textures/Skybox/back.jpg
+entity: 6
+  IdentityComponent
+    name: Backpack
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 0, -5
+    rotation: 1, 0, 0, 0
+    scale: 1, 1, 1
+  RenderableComponent
+    renderable: Mesh
+      model: Assets/Models/backpack/backpack.obj
+      origin: 0, 0, -0.55
+      material: Material
+        shading: 0
+        diffuse: ColorTerm
+          color: 0.8, 0.8, 0.8
+          texture: MaterialSlot
+            texture: Assets/Models/backpack/diffuse.jpg
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+        specular: SpecularTerm
+          color: 0.5, 0.5, 0.5
+          texture: MaterialSlot
+            texture: Assets/Models/backpack/specular.jpg
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+          shininess: 225
+        normal: NormalTerm
+          texture: MaterialSlot
+            texture: Assets/Models/backpack/normal.png
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+        emissive: ColorTerm
+          color: 0, 0, 0
+          texture: MaterialSlot
+            texture
+            filter: 0
+            wrapU: 0
+            wrapV: 0
+            flipU: false
+            flipV: false
+            tiling: 1, 1
+            offset: 0, 0
+        settings: SettingsTerm
+          alphaMode: 0
+          alphaCutoff: 0.5
+          doubleSided: false
+  ScriptComponent
+    script: Assets/Scripts/Scene1/BackpackController.lua
