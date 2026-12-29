@@ -1,5 +1,5 @@
 version: 1.9.0
-prefab: 7
+entity: 7
   IdentityComponent
     name: Cube
     tag
