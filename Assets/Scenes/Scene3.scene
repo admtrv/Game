@@ -164,9 +164,9 @@ entity: 60
     tag
   TransformComponent
     parent: 59
-    position: 0, 0.0199999, 0
+    position: 0, -0.15, 0
     rotation: 1, 0, 0, 0
-    scale: 2.62144e-13, 2.62144e-13, 2.62144e-13
+    scale: 1, 1, 1
   ColliderComponent
     shape: BoxCollider
       size: 0.25, 0.1, 0.25

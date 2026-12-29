@@ -1,7 +1,11 @@
 version: 1.20.0
 name: Game
-startScene: Assets/Scenes/Scene1.scene
+mainScene: Assets/Scenes/Scene1.scene
 mode: 3D
+icon
+gameVersion: 1.0.0
+identifier: com.bulletengine.Game
+author: Anton Dmitriev
 resolution: 1920, 1080
 fullscreen: false
 platform
