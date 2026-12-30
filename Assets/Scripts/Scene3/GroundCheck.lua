@@ -16,7 +16,7 @@ end
 function onTriggerEnter(other)
     local identity = world.get(other, "IdentityComponent")
 
-    if identity.valid and identity.tag == TAG then
+    if identity and identity.tag == TAG then
         touching[other] = true
         report()
     end

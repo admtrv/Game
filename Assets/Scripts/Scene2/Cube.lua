@@ -4,7 +4,7 @@ function onCollisionEnter(other, point, normal, depth)
     -- only player counts
     local identity = world.get(other, "IdentityComponent")
 
-    if not identity.valid or identity.tag ~= "player" then
+    if not identity or identity.tag ~= "player" then
         return
     end
 
@@ -17,7 +17,7 @@ function onCollisionEnter(other, point, normal, depth)
 
     local renderable = get("RenderableComponent").renderable
 
-    if renderable.valid then
+    if renderable then
         renderable.material.diffuse.color = Vector3.new(math.random(), math.random(), math.random())
     end
 

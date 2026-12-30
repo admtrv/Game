@@ -54,7 +54,6 @@ entity: 58
     freezeRotationZ: false
   ColliderComponent
     shape: GroundCollider
-      level: 0
       offset: 0, 0, 0
       rotation: 1, 0, 0, 0
       trigger: false

@@ -53,7 +53,6 @@ entity: 73
     freezeRotationZ: false
   ColliderComponent
     shape: GroundCollider
-      level: 0
       trigger: false
       layer: 1
       mask: -1

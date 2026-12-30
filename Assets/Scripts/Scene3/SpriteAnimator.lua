@@ -30,7 +30,7 @@ function Animator:play(name)
     self.done = false
 
     self.sprite.material.diffuse.texture.texture = clip.texture.key
-    self.sprite.source = 1
+    self.sprite.source = "Sheet"
     self.sprite.frames = Vector2.new(clip.frames, 1)
     self.sprite.frame = 0
 end
