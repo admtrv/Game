@@ -1,7 +1,8 @@
 local ORDER = {
     "Assets/Scenes/Scene1.scene",
     "Assets/Scenes/Scene2.scene",
-    "Assets/Scenes/Scene3.scene"
+    "Assets/Scenes/Scene3.scene",
+    "Assets/Scenes/Scene4.scene"
 }
 
 local function indexOf(key)

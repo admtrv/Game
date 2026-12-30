@@ -1,0 +1,37 @@
+version: 1.14.0
+entity: 1
+  IdentityComponent
+    name: Camera
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 2, 8
+    rotation: 0.996195, -0.0871557, 0, 0
+    scale: 1, 1, 1
+  CameraComponent
+    projection: 0
+    fov: 60
+    height: 10
+    near: 0.1
+    far: 500
+    main: true
+entity: 2
+  IdentityComponent
+    name: Scene Manager
+    tag
+  ScriptComponent
+    script: Assets/Scripts/SceneController.lua
+entity: 3
+  IdentityComponent
+    name: HUD
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 0, 0
+    rotation: 1, 0, 0, 0
+    scale: 1, 1, 1
+  CanvasComponent
+    order: 0
+    visible: true
+  ScriptComponent
+    script: Assets/Scripts/Scene4/Button.lua
