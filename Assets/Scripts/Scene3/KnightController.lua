@@ -74,6 +74,12 @@ function onFixedUpdate(dt)
         get("RenderableComponent").renderable.material.diffuse.texture.flipU = facing < 0
     end
 
+    local was = state
+
     state = decide(state, onGround, velocity.x, velocity.y)
     anim:play(state)
+
+    if state == "jump" and was ~= "jump" then
+        audio.play("Assets/Sounds/Jump.wav", 0.5)
+    end
 end

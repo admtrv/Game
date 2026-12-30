@@ -27,6 +27,7 @@ function onCanvasDraw(canvas)
 
     if button(canvas, "CLICK", (width - WIDTH) / 2, (height - HEIGHT) / 2) then
         clicks = clicks + 1
+        audio.play("Assets/Sounds/Click.wav")
     end
 
     local lines = {

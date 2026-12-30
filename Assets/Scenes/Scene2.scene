@@ -182,3 +182,17 @@ entity: 77
     visible: true
   ScriptComponent
     script: Assets/Scripts/Scene2/Hud.lua
+entity: 78
+  IdentityComponent
+    name: Music
+    tag
+  TransformComponent
+    parent: 0
+    position: 0, 0, 0
+    rotation: 1, 0, 0, 0
+    scale: 1, 1, 1
+  AudioComponent
+    sound: Assets/Sounds/Music.flac
+    volume: 0.4
+    loop: true
+    playing: true

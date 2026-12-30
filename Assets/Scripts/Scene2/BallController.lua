@@ -14,3 +14,7 @@ function onFixedUpdate(dt)
 
     body.addForce(push)
 end
+
+function onCollisionEnter(other, point, normal, depth)
+    audio.play("Assets/Sounds/Hit.wav", 0.5, 0.7 + math.random() * 0.6)
+end
