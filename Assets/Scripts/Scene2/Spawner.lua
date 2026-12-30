@@ -1,24 +1,9 @@
 local SPAWN_EVERY = 1.0
 local KEEP = 3
 
-local timer = 0
-local born = 0
 local alive = {}
 
-function onStart()
-    print("spawner ready")
-end
-
-function onUpdate(dt)
-    timer = timer + dt
-
-    if timer < SPAWN_EVERY then
-        return
-    end
-
-    timer = 0
-    born = born + 1
-    
+local function spawn()
     local id = world.instantiate("Assets/Prefabs/Cube.prefab")
 
     if not id then
@@ -37,4 +22,15 @@ function onUpdate(dt)
         world.destroy(old)
         print("destroyed " .. old)
     end
+end
+
+function onStart()
+    print("spawner ready")
+
+    start(function()
+        while true do
+            wait(SPAWN_EVERY)
+            spawn()
+        end
+    end)
 end
